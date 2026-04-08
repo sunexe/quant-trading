@@ -1,0 +1,38 @@
+# Data
+tushare>=1.4.0
+akshare>=1.12.0
+pandas>=2.0.0
+numpy>=1.24.0
+sqlalchemy>=2.0.0
+
+# Database
+psycopg2-binary>=2.9.0
+
+# Backtesting
+backtrader>=1.9.0
+
+# Technical Analysis
+ta-lib>=0.4.28
+ta>=0.10.0
+
+# Visualization
+matplotlib>=3.7.0
+plotly>=5.15.0
+mplfinance>=0.12.10
+
+# Statistics & ML
+scipy>=1.10.0
+statsmodels>=0.14.0
+scikit-learn>=1.3.0
+lightgbm>=4.0.0
+optuna>=3.4.0
+
+# Risk & Portfolio
+cvxpy>=1.3.0
+
+# Utils
+loguru>=0.7.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+rich>=13.0.0
